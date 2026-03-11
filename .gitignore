@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables (Sensitive)
+.env
+backend/.env
+frontend/.env
+*.env
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+
+# OS/Editor files
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Temp files
+tmp/
+temp/
